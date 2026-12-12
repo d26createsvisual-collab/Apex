@@ -5,4 +5,3 @@ Design prototype only. Every name and number is fictional; there is no banking, 
 
 - `web/` — React + Three.js build (`npm install && npm run dev`)
 - `ios/` — SwiftUI build for iOS 17 (open `CardMaterials.xcodeproj` in Xcode 16)
-- `videos/` — walkthrough recordings of the web build
