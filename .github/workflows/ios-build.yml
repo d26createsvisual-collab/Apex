@@ -12,9 +12,8 @@ jobs:
         working-directory: ios
         run: |
           set -o pipefail
-          xcodebuild -project CardMaterials.xcodeproj -scheme CardMaterials \
-            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
-            -configuration Debug CODE_SIGNING_ALLOWED=NO build | tee build.log
+          xcodebuild -project CardMaterials.xcodeproj -target CardMaterials \
+            -sdk iphonesimulator -configuration Debug CODE_SIGNING_ALLOWED=NO build | tee build.log
       - name: Upload build log
         if: always()
         uses: actions/upload-artifact@v4
